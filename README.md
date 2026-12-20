@@ -1,12 +1,12 @@
 # Hi, I'm Alihan 👋
 
-**Cyber Security Researcher** focused on offensive security, vulnerability research, and digital forensics — currently deepening my skills in Cyber Threat Intelligence (CTI).
+**Cyber Security Researcher** focused on offensive security, vulnerability research, and digital forensics. Currently deepening my skills in Cyber Threat Intelligence (CTI).
 
 - 🔭 Working on security research, bug bounty hunting, and DFIR methodology
 - 🌱 Currently learning: Cyber Threat Intelligence (CTI)
 - 🧠 Interests: Penetration Testing, Vulnerability Research, Digital Forensics & Incident Response, OSINT
-- ✍️ I write about what I learn — teaching is how I retain it
-- ⚡ Fun fact: I believe consistency beats intensity — small daily progress compounds
+- ✍️ I write about what I learn, teaching is how I retain it
+- ⚡ Fun fact: I believe consistency beats intensity. Small daily progress compounds
 
 ---
 
@@ -14,7 +14,7 @@
 
 [![CVE-2026-81650](https://img.shields.io/badge/CVE--2026--81650-CVSS%207.2%20HIGH-red?style=for-the-badge&logo=cve&logoColor=white)](https://wpscan.com/vulnerability/7c1443ae-14b4-43ca-bb1a-b6a3f9b27c57/)
 
-**NextGEN Gallery < 4.5.0 — Authenticated Arbitrary File Upload via ZIP Import** (CWE-434)
+**NextGEN Gallery < 4.5.0: Authenticated Arbitrary File Upload via ZIP Import** (CWE-434)
 Discovered and credited as finder, coordinated disclosure via WPScan. A flawed file-extension check (loop-counter reuse bug) in ZIP-import handling allowed authenticated users with gallery-management capability to upload arbitrary files to a web-accessible directory.
 
 ## 🌐 Connect
