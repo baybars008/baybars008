@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Alihan%20Sahin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Offensive%20Security%20%7C%20Vulnerability%20Research%20%7C%20DFIR&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Alihan%20Sahin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Offensive%20Security%20%7C%20Vulnerability%20Research%20%7C%20Threat%20Intelligence&descAlignY=58&descSize=18" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=whoami+%3D+security+researcher;currently+studying+Cyber+Threat+Intelligence;breaking+things+to+understand+them;writing+it+all+down+so+it+sticks" />
 
@@ -45,11 +45,11 @@ A flawed file-extension check (loop-counter reuse bug) in ZIP-import handling le
 
 ### 🌐 connect
 
-<a href="https://linkedin.com/in/alihan-sahin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://medium.com/@rades0x"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
-<a href="https://tryhackme.com/p/BaybarsSec"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
-<a href="mailto:contacttmme@proton.me"><img src="https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
-<a href="https://www.buymeacoffee.com/ACuriousResearcher"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
+<a href="https://linkedin.com/in/alihan-sahin/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://medium.com/@rades0x" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
+<a href="https://tryhackme.com/p/BaybarsSec" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
+<a href="mailto:contacttmme@proton.me" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+<a href="https://www.buymeacoffee.com/ACuriousResearcher" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
 
 <br><br>
 
@@ -67,12 +67,6 @@ A flawed file-extension check (loop-counter reuse bug) in ZIP-import handling le
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=baybars008&theme=react-dark&hide_border=true&bg_color=0d1117&color=00FF9C&line=ff2e4d&point=ffffff" width="95%" />
 
 <br><br>
-
-<img src="https://raw.githubusercontent.com/baybars008/baybars008/output/github-contribution-grid-snake-dark.svg" width="95%" />
-
-<br><br>
-
-<i>"The quieter you become, the more you are able to hear."</i>
 
 <img src="https://visitcount.itsvg.in/api?id=baybars008&icon=9&color=12" />
 
