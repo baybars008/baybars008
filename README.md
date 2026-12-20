@@ -1,58 +1,81 @@
-# Hi, I'm Alihan 👋
+<div align="center">
 
-**Cyber Security Researcher** focused on offensive security, vulnerability research, and digital forensics. Currently deepening my skills in Cyber Threat Intelligence (CTI).
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Alihan%20Sahin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Offensive%20Security%20%7C%20Vulnerability%20Research%20%7C%20DFIR&descAlignY=58&descSize=18" />
 
-- 🔭 Working on security research, bug bounty hunting, and DFIR methodology
-- 🌱 Currently learning: Cyber Threat Intelligence (CTI)
-- 🧠 Interests: Penetration Testing, Vulnerability Research, Digital Forensics & Incident Response, OSINT
-- ✍️ I write about what I learn, teaching is how I retain it
-- ⚡ Fun fact: I believe consistency beats intensity. Small daily progress compounds
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=whoami+%3D+security+researcher;currently+studying+Cyber+Threat+Intelligence;breaking+things+to+understand+them;writing+it+all+down+so+it+sticks" />
 
----
+</div>
 
-## 🛡️ Security Research
+<br>
 
-[![CVE-2026-81650](https://img.shields.io/badge/CVE--2026--81650-CVSS%207.2%20HIGH-red?style=for-the-badge&logo=cve&logoColor=white)](https://wpscan.com/vulnerability/7c1443ae-14b4-43ca-bb1a-b6a3f9b27c57/)
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-**NextGEN Gallery < 4.5.0: Authenticated Arbitrary File Upload via ZIP Import** (CWE-434)
-Discovered and credited as finder, coordinated disclosure via WPScan. A flawed file-extension check (loop-counter reuse bug) in ZIP-import handling allowed authenticated users with gallery-management capability to upload arbitrary files to a web-accessible directory.
+### `root@alihan:~#` about
 
-## 🌐 Connect
+```yaml
+role: Cyber Security Researcher
+focus: [Pentest, VulnResearch, DFIR, OSINT]
+learning: Cyber Threat Intelligence (CTI)
+mindset: consistency > intensity
+```
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://linkedin.com/in/alihan-sahin/)
-[![Medium](https://img.shields.io/badge/Medium-000000.svg?style=for-the-badge&logo=Medium&logoColor=white)](https://medium.com/@rades0x)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42.svg?style=for-the-badge&logo=TryHackMe&logoColor=white)](https://tryhackme.com/p/BaybarsSec)
-[![Proton Mail](https://img.shields.io/badge/ProtonMail-6D4AFF.svg?style=for-the-badge&logo=ProtonMail&logoColor=white)](mailto:contacttmme@proton.me)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00.svg?style=for-the-badge&logo=Buy-Me-A-Coffee&logoColor=black)](https://www.buymeacoffee.com/ACuriousResearcher)
+I research vulnerabilities, break things apart to understand them, and write up what I learn so the knowledge actually sticks.
 
-## 🛠️ Tech & Tools
+</td>
+<td width="50%" valign="top">
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+### 🛡️ advisory log
 
-## 📊 GitHub Stats
+<a href="https://wpscan.com/vulnerability/7c1443ae-14b4-43ca-bb1a-b6a3f9b27c57/">
+<img src="https://img.shields.io/badge/CVE--2026--81650-CVSS%207.2%20HIGH-ff2e4d?style=for-the-badge&logo=hackaday&logoColor=white" />
+</a>
 
-![](https://github-readme-stats.vercel.app/api?username=baybars008&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=baybars008&theme=radical&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=baybars008&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**NextGEN Gallery < 4.5.0**
+`CWE-434` Authenticated Arbitrary File Upload via ZIP Import
 
-## 🏆 Trophies
+A flawed file-extension check (loop-counter reuse bug) in ZIP-import handling let authenticated users with gallery-management rights write arbitrary files to a web-accessible path. Credited as finder, coordinated disclosure via WPScan.
 
-![](https://github-profile-trophy.vercel.app/?username=baybars008&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</td>
+</tr>
+</table>
 
----
+<div align="center">
 
-<p align="center">
-  <i>"The quieter you become, the more you are able to hear."</i>
-</p>
+### 🌐 connect
 
-<p align="center">
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=baybars008&icon=9&color=12" /></a>
-</p>
+<a href="https://linkedin.com/in/alihan-sahin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://medium.com/@rades0x"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
+<a href="https://tryhackme.com/p/BaybarsSec"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
+<a href="mailto:contacttmme@proton.me"><img src="https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+<a href="https://www.buymeacoffee.com/ACuriousResearcher"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a>
+
+<br><br>
+
+### 🧰 stack
+
+<img src="https://skillicons.dev/icons?i=c,cs,js,py,linux,raspberrypi,php,mysql,bash&theme=dark" />
+
+<br><br>
+
+### 📈 signal
+
+<img src="https://github-readme-stats.vercel.app/api?username=baybars008&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&include_all_commits=true&count_private=true" height="170" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=baybars008&theme=highcontrast&hide_border=true&background=0d1117&ring=00FF9C&fire=ff2e4d&currStreakLabel=00FF9C" height="170" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=baybars008&theme=react-dark&hide_border=true&bg_color=0d1117&color=00FF9C&line=ff2e4d&point=ffffff" width="95%" />
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/baybars008/baybars008/output/github-contribution-grid-snake-dark.svg" width="95%" />
+
+<br><br>
+
+<i>"The quieter you become, the more you are able to hear."</i>
+
+<img src="https://visitcount.itsvg.in/api?id=baybars008&icon=9&color=12" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" />
+
+</div>
